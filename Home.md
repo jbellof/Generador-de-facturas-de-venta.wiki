@@ -4,7 +4,7 @@
 
 Generador de Facturas 
 
-aparición se encargará de generar facturas de venta, de acuerdo a la información proporcionada por el cliente  
+Aplicación se encargará de generar facturas de venta, de acuerdo a la información proporcionada por el cliente  
 
 
 
