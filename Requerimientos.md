@@ -7,3 +7,5 @@
 | RQ05 | Generar una copia de la factura que se pueda descargar en PDF   .           | Laura TRASLAVIÑA  | Juan Bello
 | RQ06 | Generar facturas de manera externa a la base de datos en uso, es decir realizar una factura independiente a los datos conocidos   .           | Laura TRASLAVIÑA  | Juan Bello
 | RQ07 |que el programa tenga la capacidad de ser modular y acoplarse a las necesidades del cliente   .           | Laura TRASLAVIÑA  | Juan Bello
+
+[REQUERIMIENTOS OFICIALES]()
