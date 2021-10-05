@@ -9,5 +9,5 @@
 
 
 
-
+![Diagrama de caso de uso](https://user-images.githubusercontent.com/90292783/136106667-c2ef83ac-0101-49c5-bc1c-6a04b9b7529c.png)
 
