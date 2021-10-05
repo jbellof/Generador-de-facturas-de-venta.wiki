@@ -11,4 +11,3 @@
 
 
 
-file:///C:/Users/LENOVO/Downloads/Diagrama%20de%20caso%20de%20uso.png
