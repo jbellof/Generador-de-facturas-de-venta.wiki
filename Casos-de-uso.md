@@ -6,3 +6,9 @@
 | CU04 |Consultar registros|
 | CU05 |Conectarse a un modelo de datos diferente |
 | CU06 |Generar facturas con datos del usuario|
+
+
+
+
+
+file:///C:/Users/LENOVO/Downloads/Diagrama%20de%20caso%20de%20uso.png
