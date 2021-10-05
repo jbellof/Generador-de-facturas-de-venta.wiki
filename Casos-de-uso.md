@@ -1,9 +1,4 @@
-| Código| Nombre | 
-|-------------------------|
-| RQ01 | 
-| RQ02 |    |
-| RQ03 |   |
-| RQ04 |   |
-| RQ05 | 
-| RQ06 |       
-| RQ07 |
+| Código | Versión |
+|------|-----|
+| JDK |1.8 o superior|
+| JDK |1.8 o superior|
