@@ -1,6 +1,6 @@
 | Código | Nombre |
 |------|-----|
-| CU01 |Generar facturas |
+| [CU01](https://github.com/jbellof/Generador-de-facturas-de-venta/wiki/CU01) |Generar facturas |
 | CU02 |Cambiar estado de la factura |
 | CU03 |Consultar factura |
 | CU04 |Consultar registros|
