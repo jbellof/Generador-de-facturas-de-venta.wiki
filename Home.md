@@ -1,7 +1,7 @@
 | Requerimientos | Versión |
 |------|-----|
 | JDK |1.8 o superior|
-| IDE de desarrollo|intellij IDEA 2021.2.1|
+| IDE de desarrollo|Apache NetBeans IDE 12.1|
 | Base de datos|SQLite|
 
 Generador de Facturas 
