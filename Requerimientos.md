@@ -1,6 +1,6 @@
 | Código| Descripción | Usuario Funcional | Cumplido | 
 |-------------------------|--------------------------------|-------------------------|--------------------------------|  
-| RQ01 | Generar un factura conectándose a un modelo de datos que tenga la información, definiendo reglas de conexión .           | Laura TRASLAVIÑA  | SI  |
+| RQ01 | Generar un factura conectándose a un modelo de datos que tenga la información, definiendo reglas de conexión .           | Laura TRASLAVIÑA  | NO  |
 | RQ02 | Generar una factura a partir del ingreso de todos los valores tales como cantidad por cada producto y el precio . .           | Laura TRASLAVIÑA  | Juan Bello  |
 | RQ03 | Cambiar el estado de las facturas a pagadas adicionando medio de pago y fecha .           | Laura TRASLAVIÑA  | Juan Bello  |
 | RQ04 | el manejo de un registro que lleve la cuenta del número de facturas realizadas   .           | Laura  TRASLAVIÑA | Juan Bello  |
