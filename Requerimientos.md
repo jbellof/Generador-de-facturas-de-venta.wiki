@@ -8,4 +8,5 @@
 | RQ06 | Realizar un inicio de sesión que permita personalizar la información de las  facturas    .           | Laura TRASLAVIÑA  | Juan Bello
 | RQ07 |que el programa tenga la capacidad de ser modular y acoplarse a las necesidades del cliente   .           | Laura TRASLAVIÑA  | Juan Bello
 
-[REQUISITOS FINALES ](https://github.com/jbellof/Generador-de-facturas-de-venta/files/7247777/Desarrollador.2.pdf)
+
+[REQUISITOS FINALES ](https://github.com/jbellof/Generador-de-facturas-de-venta/files/7600097/Desarrollador.2.2.1.pdf)
